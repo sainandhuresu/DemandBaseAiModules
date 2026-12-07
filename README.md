@@ -9,3 +9,7 @@ This repository is intended to organize and document the modules, experiments, a
 ## Development
 
 Project-specific setup and usage instructions will be added as the modules are developed.
+
+## Temporary Branch Update
+
+This update verifies the `temp` branch workflow and pull request process.
